@@ -1,0 +1,57 @@
+.karla {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+    background-color: #e5eff5;
+    font-family: Karla;
+}
+#main {
+  display: grid;
+  grid-template: 4fr 5fr / 1fr 1fr;
+  grid-template-areas: 
+      "com com"
+      "month why";
+  background-color: white;
+  width: 40%;
+  margin: 8% auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.117);
+}
+#com {
+  grid-area: com;
+  padding: 40px;
+}
+#month {
+  grid-area: month;
+  background-color: #2ab2af;
+  color: #e5eff5;
+  padding: 40px;
+  border-radius: 0 0 0 10px;
+}
+#why {
+  grid-area: why;
+  background-color: #4abebd;
+  color: #e5eff5cb;
+  padding: 40px;
+  line-height: 0.6;
+  border-radius: 0 0 10px 0;
+}
+#but {
+  background-color: #c0df34;
+  padding: 20px;
+  margin: 40px 20px 10px 20px;
+  border-radius: 8px;
+  color: #e5eff5;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 5px 20px 15px rgba(0, 0, 0, 0.117);
+}
+.attribution {
+  text-align: center;
+  color: #237f7d;
+}
